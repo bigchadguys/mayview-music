@@ -1,0 +1,11 @@
+{
+  "comparator_output": 5,
+  "description": {
+    "translate": "item.mayviewmusic.improvisation_music_disc.desc"
+  },
+  "length_in_seconds": 149,
+  "sound_event": "mayviewmusic:improvisation",
+  "subtitle": {
+    "translate": "item.mayviewmusic.improvisation_music_disc.subtitle"
+  }
+}

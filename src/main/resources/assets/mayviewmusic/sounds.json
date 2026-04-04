@@ -1,0 +1,101 @@
+{
+  "waltz_for_the_lilies": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:waltz_for_the_lilies",
+        "stream": true
+      }
+    ]
+  },
+
+  "blessings": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:blessings",
+        "stream": true
+      }
+    ]
+  },
+
+  "beginning_of_infinity": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:beginning_of_infinity",
+        "stream": true
+      }
+    ]
+  },
+
+  "planes_in_space": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:planes_in_space",
+        "stream": true
+      }
+    ]
+  },
+
+  "joe_theme": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:joe_theme",
+        "stream": true
+      }
+    ]
+  },
+
+  "voyagers": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:voyagers",
+        "stream": true
+      }
+    ]
+  },
+
+  "departure": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:departure",
+        "stream": true
+      }
+    ]
+  },
+
+  "arrival": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:arrival",
+        "stream": true
+      }
+    ]
+  },
+
+  "mayview_theme": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:mayview_theme",
+        "stream": true
+      }
+    ]
+  },
+
+  "jung": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:jung",
+        "stream": true
+      }
+    ]
+  },
+
+  "improvisation": {
+    "sounds": [
+      {
+        "name": "mayviewmusic:improvisation",
+        "stream": true
+      }
+    ]
+  }
+}
+

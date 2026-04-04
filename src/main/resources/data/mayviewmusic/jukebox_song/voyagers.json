@@ -1,0 +1,11 @@
+{
+  "comparator_output": 10,
+  "description": {
+    "translate": "item.mayviewmusic.voyagers_music_disc.desc"
+  },
+  "length_in_seconds": 210,
+  "sound_event": "mayviewmusic:voyagers",
+  "subtitle": {
+    "translate": "item.mayviewmusic.voyagers_music_disc.subtitle"
+  }
+}

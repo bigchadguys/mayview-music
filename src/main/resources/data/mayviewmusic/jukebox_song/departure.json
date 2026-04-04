@@ -1,0 +1,11 @@
+{
+  "comparator_output": 4,
+  "description": {
+    "translate": "item.mayviewmusic.departure_music_disc.desc"
+  },
+  "length_in_seconds": 176,
+  "sound_event": "mayviewmusic:departure",
+  "subtitle": {
+    "translate": "item.mayviewmusic.departure_music_disc.subtitle"
+  }
+}

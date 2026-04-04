@@ -1,0 +1,11 @@
+{
+  "comparator_output": 9,
+  "description": {
+    "translate": "item.mayviewmusic.planes_in_space_music_disc.desc"
+  },
+  "length_in_seconds": 177,
+  "sound_event": "mayviewmusic:planes_in_space",
+  "subtitle": {
+    "translate": "item.mayviewmusic.planes_in_space_music_disc.subtitle"
+  }
+}
