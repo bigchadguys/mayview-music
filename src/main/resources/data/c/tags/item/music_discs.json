@@ -1,15 +1,15 @@
 {
   "values": [
-    "mayviewmusic:arrival",
-    "mayviewmusic:beginning_of_infinity",
-    "mayviewmusic:blessings",
-    "mayviewmusic:departure",
-    "mayviewmusic:improvisation",
-    "mayviewmusic:joe_theme",
-    "mayviewmusic:jung",
-    "mayviewmusic:mayview_theme",
-    "mayviewmusic:planes_in_space",
-    "mayviewmusic:voyagers",
-    "mayviewmusic:waltz_for_the_lilies"
+    "mayviewmusic:arrival_music_disc",
+    "mayviewmusic:beginning_of_infinity_music_disc",
+    "mayviewmusic:blessings_music_disc",
+    "mayviewmusic:departure_music_disc",
+    "mayviewmusic:improvisation_music_disc",
+    "mayviewmusic:joe_theme_music_disc",
+    "mayviewmusic:jung_music_disc",
+    "mayviewmusic:mayview_theme_music_disc",
+    "mayviewmusic:planes_in_space_music_disc",
+    "mayviewmusic:voyagers_music_disc",
+    "mayviewmusic:waltz_for_the_lilies_music_disc"
   ]
 }
