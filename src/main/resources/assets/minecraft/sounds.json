@@ -1,0 +1,46 @@
+{
+  "music.overworld.forest": {
+    "sounds": [
+      { "name": "mayviewmusic:beginning_of_infinity", "type": "event", "weight": 2 }
+    ]
+  },
+
+  "music.overworld.desert": {
+    "sounds": [
+      { "name": "mayviewmusic:departure", "type": "event" }
+    ]
+  },
+
+  "music.overworld.badlands": {
+    "sounds": [
+      { "name": "mayviewmusic:departure", "type": "event" }
+    ]
+  },
+
+  "music.overworld.snowy": {
+    "sounds": [
+      { "name": "mayviewmusic:blessings", "type": "event", "weight": 2 },
+      { "name": "mayviewmusic:voyagers", "type": "event", "weight": 2 }
+    ]
+  },
+
+  "music.overworld.ocean": {
+    "sounds": [
+      { "name": "mayviewmusic:beginning_of_infinity", "type": "event", "weight": 2 }
+    ]
+  },
+
+  "music.overworld.underground": {
+    "sounds": [
+      { "name": "mayviewmusic:beginning_of_infinity", "type": "event", "weight": 2 }
+    ]
+  },
+
+  "music.overworld.plains": {
+    "sounds": [
+      { "name": "mayviewmusic:arrival", "type": "event", "weight": 2 },
+      { "name": "mayviewmusic:improvisation", "type": "event", "weight": 2 },
+      { "name": "mayviewmusic:waltz_for_the_lilies", "type": "event", "weight": 2 }
+    ]
+  }
+}

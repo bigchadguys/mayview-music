@@ -1,188 +1,67 @@
 {
   "waltz_for_the_lilies": {
     "sounds": [
-      {
-        "name": "mayviewmusic:waltz_for_the_lilies",
-        "stream": true
-      }
+      {"name": "mayviewmusic:waltz_for_the_lilies", "stream": true}
     ]
   },
 
   "blessings": {
     "sounds": [
-      {
-        "name": "mayviewmusic:blessings",
-        "stream": true
-      }
+      {"name": "mayviewmusic:blessings", "stream": true}
     ]
   },
 
   "beginning_of_infinity": {
     "sounds": [
-      {
-        "name": "mayviewmusic:beginning_of_infinity",
-        "stream": true
-      }
+      {"name": "mayviewmusic:beginning_of_infinity", "stream": true}
     ]
   },
 
   "planes_in_space": {
     "sounds": [
-      {
-        "name": "mayviewmusic:planes_in_space",
-        "stream": true
-      }
+      {"name": "mayviewmusic:planes_in_space", "stream": true}
     ]
   },
 
   "joe_theme": {
     "sounds": [
-      {
-        "name": "mayviewmusic:joe_theme",
-        "stream": true
-      }
+      {"name": "mayviewmusic:joe_theme", "stream": true}
     ]
   },
 
   "voyagers": {
     "sounds": [
-      {
-        "name": "mayviewmusic:voyagers",
-        "stream": true
-      }
+      {"name": "mayviewmusic:voyagers", "stream": true}
     ]
   },
 
   "departure": {
     "sounds": [
-      {
-        "name": "mayviewmusic:departure",
-        "stream": true
-      }
+      {"name": "mayviewmusic:departure", "stream": true}
     ]
   },
 
   "arrival": {
     "sounds": [
-      {
-        "name": "mayviewmusic:arrival",
-        "stream": true
-      }
+      {"name": "mayviewmusic:arrival", "stream": true}
     ]
   },
 
   "mayview_theme": {
     "sounds": [
-      {
-        "name": "mayviewmusic:mayview_theme",
-        "stream": true
-      }
+      {"name": "mayviewmusic:mayview_theme", "stream": true}
     ]
   },
 
   "jung": {
     "sounds": [
-      {
-        "name": "mayviewmusic:jung",
-        "stream": true
-      }
+      {"name": "mayviewmusic:jung", "stream": true}
     ]
   },
 
   "improvisation": {
     "sounds": [
-      {
-        "name": "mayviewmusic:improvisation",
-        "stream": true
-      }
-    ]
-  },
-
-  "music.overworld": {
-    "sounds": [
-      { "name": "minecraft/overworld/a_familiar_room", "stream": true },
-      { "name": "minecraft/overworld/an_ordinary_day", "stream": true },
-      { "name": "minecraft/overworld/bromeliad", "stream": true },
-      { "name": "minecraft/overworld/comforting_memories", "stream": true },
-      { "name": "minecraft/overworld/crescent_dunes", "stream": true },
-      { "name": "minecraft/overworld/echo_in_the_wind", "stream": true },
-      { "name": "minecraft/overworld/firebugs", "stream": true },
-      { "name": "minecraft/overworld/floating_dream", "stream": true },
-      { "name": "minecraft/overworld/infinite_amethyst", "stream": true },
-      { "name": "minecraft/overworld/labyrinthine", "stream": true },
-      { "name": "minecraft/overworld/one_more_day", "stream": true },
-      { "name": "minecraft/overworld/wending", "stream": true },
-      { "name": "mayviewmusic:beginning_of_infinity", "stream": true, "weight": 2 },
-      { "name": "mayviewmusic:departure", "stream": true, "weight": 2 },
-      { "name": "mayviewmusic:arrival", "stream": true, "weight": 2 },
-      { "name": "mayviewmusic:improvisation", "stream": true, "weight": 2 }
-    ]
-  },
-
-  "music.overworld.forest": {
-    "sounds": [
-      { "name": "minecraft/overworld/aerie", "stream": true },
-      { "name": "minecraft/overworld/firebugs", "stream": true },
-      { "name": "minecraft/overworld/living_mice", "stream": true },
-      { "name": "minecraft/overworld/tall_grass", "stream": true },
-      { "name": "mayviewmusic:beginning_of_infinity", "stream": true, "weight": 2 }
-    ]
-  },
-
-  "music.overworld.plains": {
-    "sounds": [
-      { "name": "minecraft/overworld/one_more_day", "stream": true },
-      { "name": "minecraft/overworld/wending", "stream": true },
-      { "name": "minecraft/overworld/an_ordinary_day", "stream": true }
-    ]
-  },
-
-  "music.overworld.desert": {
-    "sounds": [
-      { "name": "minecraft/overworld/crescent_dunes", "stream": true },
-      { "name": "minecraft/overworld/echo_in_the_wind", "stream": true },
-      { "name": "mayviewmusic:departure", "stream": true }
-    ]
-  },
-
-  "music.overworld.badlands": {
-    "sounds": [
-      { "name": "minecraft/overworld/crescent_dunes", "stream": true },
-      { "name": "minecraft/overworld/labyrinthine", "stream": true },
-      { "name": "mayviewmusic:departure", "stream": true }
-    ]
-  },
-
-  "music.overworld.snowy": {
-    "sounds": [
-      { "name": "minecraft/overworld/a_familiar_room", "stream": true },
-      { "name": "minecraft/overworld/comforting_memories", "stream": true },
-      { "name": "mayviewmusic:blessings", "stream": true, "weight": 2 },
-      { "name": "mayviewmusic:voyagers", "stream": true, "weight": 2 }
-    ]
-  },
-
-  "music.overworld.ocean": {
-    "sounds": [
-      { "name": "minecraft/overworld/dripstone_caves", "stream": true },
-      { "name": "minecraft/overworld/deep_dark", "stream": true },
-      { "name": "mayviewmusic:beginning_of_infinity", "stream": true, "weight": 2 }
-    ]
-  },
-
-  "music.overworld.jungle": {
-    "sounds": [
-      { "name": "minecraft/overworld/bromeliad", "stream": true },
-      { "name": "minecraft/overworld/jungle_and_forest", "stream": true }
-    ]
-  },
-
-  "music.overworld.underground": {
-    "sounds": [
-      { "name": "minecraft/overworld/infinite_amethyst", "stream": true },
-      { "name": "minecraft/overworld/dripstone_caves", "stream": true },
-      { "name": "minecraft/overworld/deep_dark", "stream": true },
-      { "name": "mayviewmusic:beginning_of_infinity", "stream": true, "weight": 2 }
+      {"name": "mayviewmusic:improvisation", "stream": true}
     ]
   }
 }
